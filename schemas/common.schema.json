@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://openmildb.com/schemas/common.schema.json",
+  "title": "Common Definitions",
+  "definitions": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "license": { "type": "string" },
+        "description": { "type": "string" },
+        "source": { "type": "string" }
+      },
+      "required": ["license"]
+    },
+    "coordinates": {
+      "type": "object",
+      "properties": {
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+        "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "elevationMsl": { "type": "number" }
+      },
+      "required": ["lat", "lon"]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Factbook Data",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "common.schema.json#/definitions/metadata" },
+    "iso_code": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "name": { "type": "string" },
+    "is_fictional": { "type": "boolean" },
+    "Introduction": { "type": "object" },
+    "Geography": { "type": "object" },
+    "Government": { "type": "object" },
+    "Economy": { "type": "object" },
+    "Energy": { "type": "object" },
+    "Communications": { "type": "object" },
+    "Transportation": { "type": "object" },
+    "Military and Security": { "type": "object" },
+    "Transnational Issues": { "type": "object" }
+  },
+  "required": ["metadata", "iso_code", "name"]
+}

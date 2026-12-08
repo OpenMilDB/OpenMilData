@@ -1,4 +1,8 @@
 {
+  "metadata": {
+    "license": "CC0-1.0",
+    "description": "Public domain military data."
+  },
   "platforms": [
     {
       "id": "USA-V-M1A2-SEPv3",

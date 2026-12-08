@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Equipment Data",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "common.schema.json#/definitions/metadata" },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "category": { "type": "string", "enum": ["LAND_VEHICLE", "AIRCRAFT", "NAVAL", "LAND", "AIR", "SEA"] },
+          "subcategory": { "type": "string" },
+          "originCountryCode": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "defaultSidc": { "type": "string", "minLength": 15, "maxLength": 15 },
+          "imagePath": { "type": "string" },
+          "specs": { "type": "object" },
+          "components": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "componentId": { "type": "string" },
+                "quantity": { "type": "integer", "minimum": 1 }
+              },
+              "required": ["componentId"]
+            }
+          }
+        },
+        "required": ["id", "name", "category"]
+      }
+    },
+    "munitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "originCountryCode": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "specs": { "type": "object" }
+        },
+        "required": ["id", "name", "type"]
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "specs": { "type": "object" }
+        },
+        "required": ["id", "name", "type"]
+      }
+    }
+  },
+  "required": ["metadata"]
+}

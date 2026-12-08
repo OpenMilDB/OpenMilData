@@ -1,0 +1,405 @@
+{
+  "metadata": {
+    "license": "CC0-1.0",
+    "description": "Public domain military platform data for the Sovereign Republic of Emutopia."
+  },
+  "platforms": [
+    {
+      "id": "EMU-V-ET-99-REDBACK",
+      "name": "ET-99 Redback MBT",
+      "category": "LAND",
+      "subcategory": "TANK",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCT---H----",
+      "specs": {
+        "main_gun": "125mm Smoothbore",
+        "protection": "ERA / Composite / Laser Dazzler",
+        "description": "Primary heavy main battle tank of the EDF-GF (Analog: Type 99A)."
+      },
+      "components": [
+        { "componentId": "COMP-EMU-125MM", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "EMU-V-ET-96-BROWN-SNAKE",
+      "name": "ET-96 Brown Snake MBT",
+      "category": "LAND",
+      "subcategory": "TANK",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCT---M----",
+      "specs": {
+        "main_gun": "125mm Smoothbore",
+        "description": "Rugged, high-reliability MBT (Analog: Type 96B)."
+      }
+    },
+    {
+      "id": "EMU-V-ET-15-CASSOWARY",
+      "name": "ET-15 Cassowary Light Tank",
+      "category": "LAND",
+      "subcategory": "TANK",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCT---L----",
+      "specs": {
+        "main_gun": "105mm Rifled",
+        "description": "Highly mobile light tank for tropical and mountainous terrain (Analog: Type 15)."
+      }
+    },
+    {
+      "id": "EMU-V-EV-04-DINGO",
+      "name": "EV-04 Dingo IFV",
+      "category": "LAND",
+      "subcategory": "ARMORED_FIGHTING_VEHICLE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCI----P---",
+      "specs": {
+        "armament": "100mm Low-pressure gun + 30mm Cannon",
+        "description": "Heavy tracked infantry fighting vehicle (Analog: ZBD-04A)."
+      }
+    },
+    {
+      "id": "EMU-V-EV-08-WOMBAT",
+      "name": "EV-08 Wombat 8x8 IFV",
+      "category": "LAND",
+      "subcategory": "ARMORED_FIGHTING_VEHICLE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCIW---P---",
+      "specs": {
+        "armament": "30mm Cannon",
+        "description": "Wheeled infantry fighting vehicle for rapid reaction forces (Analog: ZBL-08)."
+      }
+    },
+    {
+      "id": "EMU-V-EV-10-ECHIDNA",
+      "name": "EV-10 Echidna 8x8 APC",
+      "category": "LAND",
+      "subcategory": "ARMORED_FIGHTING_VEHICLE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUMW----P---",
+      "specs": {
+        "armament": "12.7mm MG",
+        "description": "Wheeled armored personnel carrier (Analog: ZSL-10)."
+      }
+    },
+    {
+      "id": "EMU-V-EA-05-IRONBARK",
+      "name": "EA-05 Ironbark SPH",
+      "category": "LAND",
+      "subcategory": "ARTILLERY",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCA-SP-P---",
+      "specs": {
+        "armament": "155mm Howitzer",
+        "description": "Self-propelled 155mm artillery system (Analog: PLZ-05)."
+      }
+    },
+    {
+      "id": "EMU-V-EA-18-BUSHMASTER-SP",
+      "name": "EA-18 Bushmaster-SP",
+      "category": "LAND",
+      "subcategory": "ARTILLERY",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCA-SP-P---",
+      "specs": {
+        "armament": "155mm Howitzer",
+        "description": "Truck-mounted 155mm howitzer (Analog: PCL-181)."
+      }
+    },
+    {
+      "id": "EMU-V-ER-19-FIRESTORM",
+      "name": "ER-19 Firestorm MLRS",
+      "category": "LAND",
+      "subcategory": "ARTILLERY",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCA-ML-P---",
+      "specs": {
+        "description": "Long-range multiple launch rocket system (Analog: PHL-191)."
+      }
+    },
+    {
+      "id": "EMU-V-EH-10-KOOKABURRA",
+      "name": "EH-10 Kookaburra",
+      "category": "AIR",
+      "subcategory": "HELICOPTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGAVAH-----P--",
+      "specs": {
+        "description": "Attack helicopter (Analog: Z-10)."
+      }
+    },
+    {
+      "id": "EMU-V-EH-19-SWIFT",
+      "name": "EH-19 Swift",
+      "category": "AIR",
+      "subcategory": "HELICOPTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGAVAR-----P--",
+      "specs": {
+        "description": "Reconnaissance/Attack helicopter (Analog: Z-19)."
+      }
+    },
+    {
+      "id": "EMU-V-EH-20-EAGLE",
+      "name": "EH-20 Eagle",
+      "category": "AIR",
+      "subcategory": "HELICOPTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGAVAU-----P--",
+      "specs": {
+        "description": "Medium utility helicopter (Analog: Z-20)."
+      }
+    },
+    {
+      "id": "EMU-A-EF-20-MIGHTY-EMU",
+      "name": "EF-20 Mighty Emu",
+      "category": "AIR",
+      "subcategory": "FIGHTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAF-----P---",
+      "specs": {
+        "generation": "5th",
+        "stealth": "High",
+        "description": "Multi-role stealth air superiority fighter (Analog: J-20)."
+      }
+    },
+    {
+      "id": "EMU-A-EF-16-THUNDERBOLT",
+      "name": "EF-16 Thunderbolt",
+      "category": "AIR",
+      "subcategory": "FIGHTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAF-----P---",
+      "specs": {
+        "generation": "4.5",
+        "description": "Heavy multi-role strike fighter (Analog: J-16)."
+      }
+    },
+    {
+      "id": "EMU-A-EF-10-SKYHAWK-II",
+      "name": "EF-10 Skyhawk-II",
+      "category": "AIR",
+      "subcategory": "FIGHTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAF-----P---",
+      "specs": {
+        "description": "Medium multi-role fighter (Analog: J-10C)."
+      }
+    },
+    {
+      "id": "EMU-A-EB-06-BLACK-SWAN",
+      "name": "EB-06 Black Swan",
+      "category": "AIR",
+      "subcategory": "BOMBER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAB-----P---",
+      "specs": {
+        "description": "Strategic bomber (Analog: H-6N)."
+      }
+    },
+    {
+      "id": "EMU-A-EK-500-MAGPIE",
+      "name": "EK-500 Magpie",
+      "category": "AIR",
+      "subcategory": "SPECIAL_MISSION",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAW-----P---",
+      "specs": {
+        "description": "AEW&C aircraft (Analog: KJ-500)."
+      }
+    },
+    {
+      "id": "EMU-A-EY-20-ALBATROSS",
+      "name": "EY-20 Albatross",
+      "category": "AIR",
+      "subcategory": "TRANSPORT",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAT-----P---",
+      "specs": {
+        "description": "Strategic transport/tanker (Analog: Y-20)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-03-CONTINENTAL",
+      "name": "Type 03 Continental Carrier",
+      "category": "SEA",
+      "subcategory": "CARRIER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSNC-----P---",
+      "specs": {
+        "description": "CATOBAR aircraft carrier (Analog: Type 003)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-55-LEVIATHAN",
+      "name": "Type 55 Leviathan Destroyer",
+      "category": "SEA",
+      "subcategory": "DESTROYER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSND----P---",
+      "specs": {
+        "vls_cells": 112,
+        "tonnage": 13000,
+        "description": "Large guided-missile destroyer (Analog: Type 055)."
+      },
+      "components": [
+        { "componentId": "COMP-EMU-AESA-V1", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "EMU-S-TYPE-52-TSUNAMI",
+      "name": "Type 52 Tsunami Destroyer",
+      "category": "SEA",
+      "subcategory": "DESTROYER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSND----P---",
+      "specs": {
+        "description": "Guided-missile destroyer (Analog: Type 052D)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-54-BARRACUDA",
+      "name": "Type 54 Barracuda Frigate",
+      "category": "SEA",
+      "subcategory": "FRIGATE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSNF----P---",
+      "specs": {
+        "description": "Multi-role frigate (Analog: Type 054A)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-56-STINGRAY",
+      "name": "Type 56 Stingray Corvette",
+      "category": "SEA",
+      "subcategory": "CORVETTE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSNR----P---",
+      "specs": {
+        "description": "Coastal corvette (Analog: Type 056A)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-075-PLATYPUS",
+      "name": "Type 075 Platypus LHD",
+      "category": "SEA",
+      "subcategory": "AMPHIBIOUS",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSNH-----P---",
+      "specs": {
+        "description": "Landing Helicopter Dock (Analog: Type 075)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-071-CROC",
+      "name": "Type 071 Croc LPD",
+      "category": "SEA",
+      "subcategory": "AMPHIBIOUS",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSNHL----P---",
+      "specs": {
+        "description": "Landing Platform Dock (Analog: Type 071)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-94-WHALE",
+      "name": "Type 94 Whale SSBN",
+      "category": "SEA",
+      "subcategory": "SUBMARINE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSNBS---P---",
+      "specs": {
+        "description": "Nuclear ballistic missile submarine (Analog: Type 094)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-93-SHARK",
+      "name": "Type 93 Shark SSN",
+      "category": "SEA",
+      "subcategory": "SUBMARINE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSNF----P---",
+      "specs": {
+        "description": "Nuclear attack submarine (Analog: Type 093)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-39-OCTOPUS",
+      "name": "Type 39 Octopus SSK",
+      "category": "SEA",
+      "subcategory": "SUBMARINE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSSNC----P---",
+      "specs": {
+        "description": "Conventional attack submarine (Analog: Type 039C)."
+      }
+    },
+    {
+      "id": "EMU-V-ES-09-TAIPAN",
+      "name": "ES-09 Taipan SAM",
+      "category": "LAND",
+      "subcategory": "AIR_DEFENSE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCD----P---",
+      "specs": {
+        "range_km": 200,
+        "description": "Long-range surface-to-air missile system (Analog: HQ-9B)."
+      }
+    },
+    {
+      "id": "EMU-V-ES-16-DEATH-ADDER",
+      "name": "ES-16 Death Adder SAM",
+      "category": "LAND",
+      "subcategory": "AIR_DEFENSE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCD----P---",
+      "specs": {
+        "range_km": 70,
+        "description": "Medium-range surface-to-air missile system (Analog: HQ-16C)."
+      }
+    },
+    {
+      "id": "EMU-V-ES-17-GOANNA",
+      "name": "ES-17 Goanna SHORAD",
+      "category": "LAND",
+      "subcategory": "AIR_DEFENSE",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCD----P---",
+      "specs": {
+        "description": "Tracked short-range air defense system (Analog: HQ-17A)."
+      }
+    },
+    {
+      "id": "EMU-A-EF-15-SEA-EAGLE",
+      "name": "EF-15 Sea Eagle",
+      "category": "AIR",
+      "subcategory": "FIGHTER",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPAF-----P---",
+      "specs": {
+        "description": "Carrier-based multi-role fighter (Analog: J-15)."
+      }
+    },
+    {
+      "id": "EMU-A-ED-11-GHOST-BAT",
+      "name": "ED-11 Ghost Bat",
+      "category": "AIR",
+      "subcategory": "UAV",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGPUCV-----P--",
+      "specs": {
+        "description": "Stealth UCAV (Analog: GJ-11)."
+      }
+    },
+    {
+      "id": "EMU-S-TYPE-901-BARRIER",
+      "name": "Type 901 Great Barrier Supply Ship",
+      "category": "SEA",
+      "subcategory": "SUPPORT",
+      "origin_country_code": "EMU",
+      "default_sidc": "SFGSNR-----P---",
+      "specs": {
+        "description": "Fast combat support ship (Analog: Type 901)."
+      }
+    }
+
+  ]
+}

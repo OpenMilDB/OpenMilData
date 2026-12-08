@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "license": "CC0-1.0",
+    "description": "Public domain Order of Battle data for the Sovereign Republic of Emutopia."
+  },
+  "orbats": [
+    {
+      "id": "ORBAT-EMU-NORTHERN-THEATER",
+      "name": "EDF Northern Theater Command",
+      "country": "EMU",
+      "units": [
+        {
+          "id": "UNIT-EMU-NTC-HQ",
+          "name": "Northern Theater Command HQ",
+          "echelon": "COMMAND",
+          "sidc": "SFGP----------P",
+          "location": { "lat": -12.4634, "lon": 130.8456 }
+        },
+        {
+          "id": "UNIT-EMU-71-ARMY",
+          "parent_id": "UNIT-EMU-NTC-HQ",
+          "name": "71st Continental Army",
+          "echelon": "CORPS",
+          "template_id": "TEMPLATE-EMU-CONTINENTAL-ARMY",
+          "location": { "lat": -12.4, "lon": 131.0 }
+        },
+        {
+          "id": "UNIT-EMU-1-BDE",
+          "parent_id": "UNIT-EMU-71-ARMY",
+          "name": "1st Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-HEAVY",
+          "location": { "lat": -12.5, "lon": 131.1 }
+        },
+        {
+          "id": "UNIT-EMU-AF-1-DIV",
+          "parent_id": "UNIT-EMU-NTC-HQ",
+          "name": "1st Air Division",
+          "echelon": "DIVISION",
+          "template_id": "TEMPLATE-EMU-AIR-DIVISION",
+          "location": { "lat": -12.42, "lon": 130.89 }
+        },
+        {
+          "id": "UNIT-EMU-NTC-FLEET",
+          "parent_id": "UNIT-EMU-NTC-HQ",
+          "name": "Northern Oceanic Fleet",
+          "echelon": "COMMAND",
+          "template_id": "TEMPLATE-EMU-NAVAL-FLEET",
+          "location": { "lat": -12.45, "lon": 130.83 }
+        }
+
+      ]
+    }
+  ]
+}

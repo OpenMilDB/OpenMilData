@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Fictional Entities",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "common.schema.json#/definitions/metadata" },
+    "fictional_entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "iso_code": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "name": { "type": "string" },
+          "region": { "type": "string" },
+          "capital": { "type": "string" },
+          "is_fictional": { "type": "integer", "enum": [0, 1] },
+          "json_data": { "type": "string" },
+          "data_source": { "type": "string" },
+          "data_license": { "type": "string" }
+        },
+        "required": ["iso_code", "name"]
+      }
+    }
+  },
+  "required": ["metadata", "fictional_entities"]
+}

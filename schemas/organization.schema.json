@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Organization Templates",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "common.schema.json#/definitions/metadata" },
+    "templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "domain": { "type": "string", "enum": ["LAND", "AIR", "SEA"] },
+          "source": { "type": "string" },
+          "version": { "type": "string" },
+          "units": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": { "type": "string" },
+                "parent_id": { "type": ["string", "null"] },
+                "name": { "type": "string" },
+                "echelon": { "type": "string" },
+                "sidc": { "type": "string", "minLength": 15, "maxLength": 15 },
+                "template_id": { "type": "string" },
+                "equipment": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "name": { "type": "string" },
+                      "quantity": { "type": "integer", "minimum": 1 },
+                      "equipment_id": { "type": "string" },
+                      "mount_type": { "type": "string", "enum": ["E", "W", "M"] }
+                    },
+                    "required": ["name"]
+                  }
+                },
+                "personnel": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "billet_name": { "type": "string" },
+                      "rank_designation": { "type": "string" },
+                      "quantity": { "type": "integer", "minimum": 1 }
+                    },
+                    "required": ["billet_name"]
+                  }
+                }
+              },
+              "required": ["id", "name"]
+            }
+          }
+        },
+        "required": ["id", "name"]
+      }
+    }
+  },
+  "required": ["metadata"]
+}

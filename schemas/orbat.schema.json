@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Order of Battle (ORBAT)",
+  "type": "object",
+  "properties": {
+    "metadata": { "$ref": "common.schema.json#/definitions/metadata" },
+    "orbatId": { "type": "string" },
+    "orbats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "iso_code": { "type": "string" },
+          "units": { "type": "array" }
+        },
+        "required": ["id", "name"]
+      }
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "parent_id": { "type": ["string", "null"] },
+          "template_id": { "type": "string" },
+          "echelon": { "type": "string" },
+          "sidc": { "type": "string", "minLength": 15, "maxLength": 15 },
+          "affiliation": { "type": "string", "enum": ["FRIENDLY", "HOSTILE", "NEUTRAL", "UNKNOWN"] },
+          "coordinates": { "$ref": "common.schema.json#/definitions/coordinates" },
+          "equipment": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "equipmentId": { "type": "string" },
+                "quantity": { "type": "integer", "minimum": 1 }
+              },
+              "required": ["equipmentId", "quantity"]
+            }
+          }
+        },
+        "required": ["id", "name"]
+      }
+    }
+  },
+  "required": ["metadata"]
+}

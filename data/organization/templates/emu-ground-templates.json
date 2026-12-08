@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "license": "CC0-1.0",
+    "description": "Public domain unit templates for the Sovereign Republic of Emutopia."
+  },
+  "templates": [
+    {
+      "id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-HEAVY",
+      "name": "Emutopian Heavy Combined Arms Brigade",
+      "domain": "LAND",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Heavy Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFGPU---------P"
+        },
+        {
+          "id": "TUNIT-EMU-BDE-HQ",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Brigade HQ & Service Company",
+          "echelon": "COMPANY",
+          "sidc": "SFGPUS--------P"
+        },
+        {
+          "id": "TUNIT-EMU-CA-BN-1",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Combined Arms Battalion (Heavy)",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCG-------P",
+          "equipment": [
+            { "name": "ET-99 Redback", "quantity": 40, "equipment_id": "EMU-V-ET-99-REDBACK" },
+            { "name": "EV-04 Dingo", "quantity": 40, "equipment_id": "EMU-V-EV-04-DINGO" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-CA-BN-2",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Combined Arms Battalion (Heavy)",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCG-------P",
+          "equipment": [
+            { "name": "ET-99 Redback", "quantity": 40, "equipment_id": "EMU-V-ET-99-REDBACK" },
+            { "name": "EV-04 Dingo", "quantity": 40, "equipment_id": "EMU-V-EV-04-DINGO" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-ARTY-BN",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Artillery Battalion",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCAH------P",
+          "equipment": [
+            { "name": "EA-05 Ironbark", "quantity": 18, "equipment_id": "EMU-V-EA-05-IRONBARK" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-AD-BN",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Air Defense Battalion",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCD-------P"
+        },
+        {
+          "id": "TUNIT-EMU-RECON-BN",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Reconnaissance Battalion",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUR--------P"
+        },
+        {
+          "id": "TUNIT-EMU-SUPPORT-BN",
+          "parent_id": "TUNIT-EMU-BDE-ROOT",
+          "name": "Service Support Battalion",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUS--------P"
+        }
+      ]
+    },
+    {
+      "id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-MEDIUM",
+      "name": "Emutopian Medium Combined Arms Brigade",
+      "domain": "LAND",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-BDE-MED-ROOT",
+          "name": "Medium Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFGPU---------P"
+        },
+        {
+          "id": "TUNIT-EMU-BDE-MED-HQ",
+          "parent_id": "TUNIT-EMU-BDE-MED-ROOT",
+          "name": "Brigade HQ & Service Company",
+          "echelon": "COMPANY",
+          "sidc": "SFGPUS--------P"
+        },
+        {
+          "id": "TUNIT-EMU-CA-BN-MED-1",
+          "parent_id": "TUNIT-EMU-BDE-MED-ROOT",
+          "name": "Combined Arms Battalion (Medium)",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCIW------P",
+          "equipment": [
+            { "name": "EV-08 Wombat", "quantity": 40, "equipment_id": "EMU-V-EV-08-WOMBAT" },
+            { "name": "EV-10 Echidna", "quantity": 20, "equipment_id": "EMU-V-EV-10-ECHIDNA" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-ARTY-BN-MED",
+          "parent_id": "TUNIT-EMU-BDE-MED-ROOT",
+          "name": "Artillery Battalion (Wheeled)",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCAH------P",
+          "equipment": [
+            { "name": "EA-18 Bushmaster-SP", "quantity": 18, "equipment_id": "EMU-V-EA-18-BUSHMASTER-SP" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-LIGHT",
+      "name": "Emutopian Light Combined Arms Brigade",
+      "domain": "LAND",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-BDE-LT-ROOT",
+          "name": "Light Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFGPU---------P"
+        },
+        {
+          "id": "TUNIT-EMU-CA-BN-LT-1",
+          "parent_id": "TUNIT-EMU-BDE-LT-ROOT",
+          "name": "Combined Arms Battalion (Light)",
+          "echelon": "BATTALION",
+          "sidc": "SFGPUCT---L---P",
+          "equipment": [
+            { "name": "ET-15 Cassowary", "quantity": 30, "equipment_id": "EMU-V-ET-15-CASSOWARY" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEMPLATE-EMU-CONTINENTAL-ARMY",
+      "name": "Emutopian Continental Army",
+      "domain": "LAND",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "Continental Army",
+          "echelon": "CORPS",
+          "sidc": "SFGPU---------P"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-1",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "1st Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-HEAVY"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-2",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "2nd Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-HEAVY"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-3",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "3rd Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-MEDIUM"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-4",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "4th Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-MEDIUM"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-5",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "5th Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-LIGHT"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-BDE-6",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "6th Outback Combined Arms Brigade",
+          "echelon": "BRIGADE",
+          "template_id": "TEMPLATE-EMU-COMBINED-ARMS-BRIGADE-LIGHT"
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-ARTY-BDE",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "Army Artillery Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFGPUCA-------P",
+          "equipment": [
+            { "name": "ER-19 Firestorm", "quantity": 36, "equipment_id": "EMU-V-ER-19-FIRESTORM" },
+            { "name": "EA-05 Ironbark", "quantity": 36, "equipment_id": "EMU-V-EA-05-IRONBARK" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-ARMY-AD-BDE",
+          "parent_id": "TUNIT-EMU-ARMY-ROOT",
+          "name": "Army Air Defense Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFGPUCD-------P",
+          "equipment": [
+            { "name": "ES-09 Taipan", "quantity": 24, "equipment_id": "EMU-V-ES-09-TAIPAN" },
+            { "name": "ES-16 Death Adder", "quantity": 24, "equipment_id": "EMU-V-ES-16-DEATH-ADDER" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEMPLATE-EMU-AIR-DIVISION",
+      "name": "Emutopian Air Force Division",
+      "domain": "AIR",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-AIR-DIV-ROOT",
+          "name": "Air Division",
+          "echelon": "DIVISION",
+          "sidc": "SFAP----------P"
+        },
+        {
+          "id": "TUNIT-EMU-AIR-BDE-STEALTH",
+          "parent_id": "TUNIT-EMU-AIR-DIV-ROOT",
+          "name": "1st Stealth Fighter Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFAPMF-----A---",
+          "equipment": [
+            { "name": "EF-20 Mighty Emu", "quantity": 36, "equipment_id": "EMU-A-EF-20-MIGHTY-EMU" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-AIR-BDE-STRIKE",
+          "parent_id": "TUNIT-EMU-AIR-DIV-ROOT",
+          "name": "2nd Strike Fighter Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFAPMF-----A---",
+          "equipment": [
+            { "name": "EF-16 Thunderbolt", "quantity": 36, "equipment_id": "EMU-A-EF-16-THUNDERBOLT" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-AIR-BDE-MULTI",
+          "parent_id": "TUNIT-EMU-AIR-DIV-ROOT",
+          "name": "3rd Multi-role Fighter Brigade",
+          "echelon": "BRIGADE",
+          "sidc": "SFAPMF-----A---",
+          "equipment": [
+            { "name": "EF-10 Skyhawk-II", "quantity": 48, "equipment_id": "EMU-A-EF-10-SKYHAWK-II" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TEMPLATE-EMU-NAVAL-FLEET",
+      "name": "Emutopian Naval Fleet",
+      "domain": "SEA",
+      "source": "SYNTHETIC",
+      "units": [
+        {
+          "id": "TUNIT-EMU-NAVY-ROOT",
+          "name": "Oceanic Fleet",
+          "echelon": "COMMAND",
+          "sidc": "SNS---------P"
+        },
+        {
+          "id": "TUNIT-EMU-CARRIER-GROUP",
+          "parent_id": "TUNIT-EMU-NAVY-ROOT",
+          "name": "Carrier Strike Group",
+          "echelon": "GROUP",
+          "sidc": "SNS---------P",
+          "equipment": [
+            { "name": "Type 03 Continental Carrier", "quantity": 1, "equipment_id": "EMU-S-TYPE-03-CONTINENTAL" },
+            { "name": "EF-15 Sea Eagle", "quantity": 48, "equipment_id": "EMU-A-EF-15-SEA-EAGLE" },
+            { "name": "EK-500 Magpie", "quantity": 4, "equipment_id": "EMU-A-EK-500-MAGPIE" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-DESRON-1",
+          "parent_id": "TUNIT-EMU-NAVY-ROOT",
+          "name": "1st Destroyer Squadron",
+          "echelon": "SQUADRON",
+          "sidc": "SFGSSND----P---",
+          "equipment": [
+            { "name": "Type 55 Leviathan", "quantity": 2, "equipment_id": "EMU-S-TYPE-55-LEVIATHAN" },
+            { "name": "Type 52 Tsunami", "quantity": 4, "equipment_id": "EMU-S-TYPE-52-TSUNAMI" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-FRIGRON-1",
+          "parent_id": "TUNIT-EMU-NAVY-ROOT",
+          "name": "1st Frigate Squadron",
+          "echelon": "SQUADRON",
+          "sidc": "SFGSSNF----P---",
+          "equipment": [
+            { "name": "Type 54 Barracuda", "quantity": 8, "equipment_id": "EMU-S-TYPE-54-BARRACUDA" }
+          ]
+        },
+        {
+          "id": "TUNIT-EMU-SUBRON-1",
+          "parent_id": "TUNIT-EMU-NAVY-ROOT",
+          "name": "1st Submarine Squadron",
+          "echelon": "SQUADRON",
+          "sidc": "SFGSSNBS---P---",
+          "equipment": [
+            { "name": "Type 94 Whale", "quantity": 4, "equipment_id": "EMU-S-TYPE-94-WHALE" },
+            { "name": "Type 93 Shark", "quantity": 6, "equipment_id": "EMU-S-TYPE-93-SHARK" }
+          ]
+        }
+      ]
+    }
+
+  ]
+}
