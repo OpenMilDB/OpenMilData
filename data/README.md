@@ -14,6 +14,9 @@ data/
 ├── factbook-training/      # Narrative and geopolitical context (Factbook style)
 ├── fictional-entities.json # Registry of fictional countries/factions
 └── schemas/                # JSON Schemas for validation (moved to root)
+
+external/                   # External data sources and submodules
+└── factbook.json/          # Submodule: CIA World Factbook in JSON (github.com/factbook/factbook.json)
 ```
 
 ## Metadata Header
